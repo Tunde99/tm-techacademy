@@ -18,9 +18,8 @@ A responsive landing page for **tm-techacademy**, built to showcase online IT an
    
 * Built by Adetoro Babatunde.
 
-🔗 Live site:https://tm-techacademy
-1.vercel.app/ 📦 Repository:https://github.com/Tunde99/tm-techacademy
+🔗 Live site:https://tm-techacademy1.vercel.app/ 📦 Repository:https://github.com/Tunde99/tm-techacademy
 
 
 
-   **live site:https://tm-techacademy1.vercel.app/
+ 
