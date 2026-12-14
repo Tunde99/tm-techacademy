@@ -15,3 +15,5 @@ A responsive landing page for **tm-techacademy**, built to showcase online IT an
 ## Local Setup
 1. Clone the repository.
 2. Open `index.html` in your browser or run it via a local live server.
+
+   **live site:https://tm-techacademy1.vercel.app/
