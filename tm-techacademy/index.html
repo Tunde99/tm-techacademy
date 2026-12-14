@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f4">
+  <meta name="description" content="Learn practical technology and creative skills with TM-Tech Academy. Explore courses, preview the curriculum, and start your next chapter.">
+  <title>TM-Tech Academy | Learn it. Build it. Make it yours.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="TM-Tech Academy home"><span class="brand-mark" aria-hidden="true">T</span><span>TM-Tech <b>Academy</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#courses">Courses</a><a href="#why-us">Why TM-Tech</a><a href="#testimonials">Student stories</a>
+      <a class="nav-cta" href="#courses">Explore courses <span aria-hidden="true">↗</span></a>
+      <button class="cart-trigger" type="button" data-open-cart aria-label="Open shopping cart">Cart <span class="cart-count">0</span></button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1 id="hero-title">Turn your curiosity into a <span>tech career.</span></h1>
+        <p class="hero-description">Learn practical, in-demand skills with expert mentors, real projects, and a community that keeps you moving forward.</p>
+        <form class="quick-finder" id="finder-form" role="search">
+          <label for="finder-search">What would you like to learn?</label>
+          <div class="finder-controls">
+            <input id="finder-search" type="search" list="course-suggestions" placeholder="Try product design or cybersecurity" autocomplete="off" aria-describedby="finder-help">
+            <datalist id="course-suggestions"></datalist>
+            <select id="finder-category" aria-label="Choose a course category"><option value="all">Any subject</option></select>
+            <button class="button button-dark" type="submit">Find my course <span aria-hidden="true">↗</span></button>
+          </div>
+          <small id="finder-help">Search a course name to jump straight to its curriculum and enrollment options.</small>
+        </form>
+        <div class="social-proof"><div class="avatar-stack" aria-hidden="true"><span>AM</span><span>KO</span><span>TI</span><span>+</span></div><p><strong>2,500+ learners</strong><br>building what's next</p></div>
+      </div>
+      <div class="hero-art" aria-label="A code editor showing a new project" role="img"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="code-card" aria-hidden="true"><div class="code-top"><i></i><i></i><i></i><small>your-next-project.js</small></div><pre><i>01</i> <em>const</em> future = {
+<i>02</i>   skills: [<b>"design"</b>,
+<i>03</i>     <b>"code", "create"</b>],
+<i>04</i>   mindset: <b>"keep learning"</b>,
+<i>05</i>   ready: <strong>true</strong>
+<i>06</i>};
+<i>07</i>
+<i>08</i> <em>build</em>(future); <span>▌</span></pre></div><div class="float-chip chip-live"><span class="live-dot"></span> Learn by doing</div><div class="float-chip chip-spark" aria-hidden="true">✳</div><div class="art-caption"><b>Learn it.</b> Build it.<br>Make it yours.</div></div>
+    </section>
+
+    <section class="proof-row" aria-label="Academy highlights"><div><strong>01</strong><span>Practical, project-led learning</span></div><div><strong>02</strong><span>Mentors who work in tech</span></div><div><strong>03</strong><span>Skills for real work</span></div><div><strong>04</strong><span>Flexible online study</span></div></section>
+
+    <section class="courses-section wrap" id="courses" aria-labelledby="courses-title">
+      <div class="section-heading"><div><p class="eyebrow">CHOOSE YOUR PATH</p><h2 id="courses-title">Skills that move<br>you <span>forward.</span></h2></div><p>Start with what excites you. Every course has hands-on practice to help you go from curious to confident.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter courses"></div>
+      <div class="catalog-controls">
+        <label class="catalog-search"><span class="visually-hidden">Search courses</span><input id="course-search" type="search" placeholder="Search courses…"></label>
+        <label>Level <select id="level-filter"><option value="all">Any level</option><option>Beginner</option><option>Intermediate</option></select></label>
+        <label>Length <select id="length-filter"><option value="all">Any length</option><option value="short">Up to 12 weeks</option><option value="medium">3 to 6 months</option><option value="long">More than 6 months</option></select></label>
+        <label>Sort <select id="sort-courses"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="duration">Duration</option></select></label>
+      </div>
+      <p class="results-count" aria-live="polite"></p>
+      <div class="course-grid" aria-live="polite"></div>
+      <p class="empty-state" hidden>No courses match those filters. Try another search or clear a filter.</p>
+      <p class="course-note">Every course includes practical projects, learning resources, mentor support, and a certificate of completion.</p>
+    </section>
+
+    <section class="why-section wrap" id="why-us"><div class="why-visual"><div class="why-card"><span class="why-mark" aria-hidden="true">✳</span><span class="why-big">Learn<br>by doing.</span><span class="why-small">YOUR IDEAS, MADE REAL</span><div class="why-stamp">TM<br>TECH</div></div></div><div class="why-copy"><p class="eyebrow">MORE THAN A COURSE</p><h2>A learning experience built around <span>you.</span></h2><p>Keep learning practical, supportive, and focused on skills employers and clients need.</p><ul><li><span aria-hidden="true">✓</span><div><b>Make real things</b><small>Build a portfolio with projects you can show off.</small></div></li><li><span aria-hidden="true">✓</span><div><b>Get guidance that gets you</b><small>Ask questions and learn with experienced mentors.</small></div></li><li><span aria-hidden="true">✓</span><div><b>Fit learning into your life</b><small>Study online with a schedule that works for you.</small></div></li></ul><a class="button button-dark" href="#courses">Browse all courses <span aria-hidden="true">↗</span></a></div></section>
+
+    <section class="pricing-section" id="pricing" aria-labelledby="pricing-title"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">SIMPLE ENROLLMENT</p><h2 id="pricing-title">Choose how you<br>want to <span>learn.</span></h2></div><p>Pick your course and the payment option that works for you. Review your selection in the cart before you enroll.</p></div><div class="pricing-grid"><article class="pricing-card"><p class="eyebrow">ONE COURSE</p><h3>Learn at your pace</h3><p>Full access to your chosen course, projects, and learning resources.</p><ul><li>Self-paced course materials</li><li>Practical portfolio project</li><li>Certificate of completion</li></ul><a class="button button-dark" href="#courses">Browse courses <span aria-hidden="true">↗</span></a></article><article class="pricing-card featured-price"><span class="price-tag">FLEXIBLE OPTION</span><p class="eyebrow">PAY IN PARTS</p><h3>Spread the cost</h3><p>Ask our admissions team about available installment plans before enrollment.</p><ul><li>Personal enrollment guidance</li><li>Discuss a payment schedule</li><li>Help picking your course</li></ul><a class="button button-lime" href="#enroll">Ask about installments <span aria-hidden="true">↗</span></a></article></div><p class="pricing-note">Course fees and installment terms are confirmed by admissions before you enroll.</p></div></section>
+
+    <section class="testimonial-section wrap" id="testimonials" aria-labelledby="testimonials-title"><p class="eyebrow">LEARNERS, IN THEIR OWN WORDS</p><h2 id="testimonials-title">Big goals. <span>Real progress.</span></h2><div class="testimonial-grid"><blockquote><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“I went from watching tutorials to building a real portfolio. The mentors made the difference.”</p><footer><span class="student-avatar avatar-one">AO</span><span><b>Amaka O.</b><small>Frontend Development</small></span></footer></blockquote><blockquote><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“The projects helped everything click. I now feel confident taking on design work.”</p><footer><span class="student-avatar avatar-two">DM</span><span><b>David M.</b><small>UI/UX Design</small></span></footer></blockquote><blockquote><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Clear lessons, great support, and skills I can use immediately at work.”</p><footer><span class="student-avatar avatar-three">ZI</span><span><b>Zainab I.</b><small>Data Analytics</small></span></footer></blockquote></div></section>
+
+    <section class="faq-section wrap" id="faq" aria-labelledby="faq-title"><div class="faq-intro"><p class="eyebrow">GOOD QUESTIONS</p><h2 id="faq-title">A few things you might <span>wonder.</span></h2><p>Still deciding? Browse the courses or get in touch with the academy team.</p><a href="#enroll" class="text-button">Talk to admissions <span aria-hidden="true">↗</span></a></div><div class="faq-list"><details><summary>Do I need experience before I start?<span aria-hidden="true">+</span></summary><p>Most courses are designed for beginners, so you can start with the basics. Check each course preview for its recommended level.</p></details><details><summary>How are the courses delivered?<span aria-hidden="true">+</span></summary><p>Courses are delivered online with guided lessons, practical projects, and mentor support. Study around your schedule.</p></details><details><summary>Can I pay in installments?<span aria-hidden="true">+</span></summary><p>Installment options may be available. Send an inquiry through the enrollment form and admissions will share current terms.</p></details><details><summary>Will I receive a certificate?<span aria-hidden="true">+</span></summary><p>Learners who complete their course requirements receive a certificate of completion from TM-Tech Academy.</p></details><details><summary>What happens after I add a course to cart?<span aria-hidden="true">+</span></summary><p>Review your selection and total, then continue to the enrollment form. The academy team will contact you with next steps.</p></details></div></section>
+
+    <section class="enroll-section" id="enroll" aria-labelledby="enroll-title"><div class="enroll-inner wrap"><div><p class="eyebrow">READY WHEN YOU ARE</p><h2 id="enroll-title">Your next skill is<br>closer than you <em>think.</em></h2><p>Tell us what you want to learn. Our team will help you get started.</p></div><form class="enroll-form" id="enroll-form"><label for="full-name">Your name</label><input id="full-name" name="name" type="text" placeholder="e.g. Ada Okafor" autocomplete="name" required><label for="enroll-email">Email address</label><input id="enroll-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required><label for="course-choice">Course you’re interested in</label><select id="course-choice" name="course" required><option value="" disabled selected>Choose a course</option></select><button class="button button-lime" type="submit">Get course information <span aria-hidden="true">↗</span></button><p class="form-message" id="form-message" aria-live="polite">We’ll be in touch with enrollment and payment details.</p></form></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">T</span><span>TM-Tech <b>Academy</b></span></a><p>Learn today. Build what’s next.</p><nav aria-label="Footer navigation"><a href="#courses">Courses</a><a href="#faq">FAQs</a><a href="#enroll">Contact</a></nav><span>© <span id="year">2026</span> TM-Tech Academy</span></footer>
+</body>
+</html>
